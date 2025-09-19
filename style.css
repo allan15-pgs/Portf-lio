@@ -1,0 +1,81 @@
+body{
+    background-color: #00008B;
+    color: white;
+}
+header{
+    background-color: #00008B;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+nav{
+    background-color: #00008B
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #372ba7;
+  display: flex;
+  justify-content: center;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+curso{
+    background-color: #00008B;
+    color: white;
+}
+certificado{
+    background-color: #00008B;
+    color: white;
+}
+h1{
+  text-align: center;
+  text-transform: uppercase;
+  color: #02d9e0;
+}
+
+p{
+  text-indent: 50px;
+  text-align: justify;
+  letter-spacing: 3px;
+}
+
+a{
+  text-decoration: none;
+  color: #008CBA;
+}
+footer{
+  background-color:#372ba7;
+  padding: 8px;
+  text-align:start ;
+  border-top: 1px solid #e7e7e7;
+  bottom: 0;
+  left: 0px;
+  height: 120px;
+  position: fixed;
+  width: 100%;
+}
+certificado.1{
+    letter-spacing: 3px;
+    text-align: center;
+    
+}
+texto{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    text-indent: 500px;
+    letter-spacing: 
+    
+}
+    
